@@ -76,5 +76,6 @@ No. Any missing platform can be covered with a CSV or Excel export.
 
 ## Related projects
 
+- [Claude Marketing Agents: 10 agents for ads, SEO and lead generation](https://github.com/busykya/claude-marketing-agents)
 - [Lead Generation Audit skill for Meta and Google Ads](https://github.com/busykya/lead-gen-research-audit-skill)
 - [Video Summarizer skill for Claude](https://github.com/busykya/video-summarizer-skill)
