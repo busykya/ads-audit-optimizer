@@ -1,0 +1,20 @@
+{
+  "name": "ads-audit-optimizer",
+  "version": "1.0.0",
+  "description": "8 Claude skills to audit Google Ads, Meta Ads, SEO, tracking and offline marketing. Finds wasted spend, checks GA4 and consent setup, and writes a scored action plan.",
+  "author": {
+    "name": "Prabhat Kumar Malviya",
+    "url": "https://github.com/busykya"
+  },
+  "homepage": "https://busykya.github.io/ads-audit-optimizer/",
+  "repository": "https://github.com/busykya/ads-audit-optimizer",
+  "keywords": [
+    "claude-skills",
+    "google-ads",
+    "meta-ads",
+    "ppc",
+    "seo",
+    "marketing-audit",
+    "ga4"
+  ]
+}

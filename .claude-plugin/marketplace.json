@@ -1,0 +1,16 @@
+{
+  "name": "busykya-ads",
+  "description": "Google Ads and Meta Ads Audit Skills for Claude",
+  "owner": {
+    "name": "Prabhat Kumar Malviya",
+    "url": "https://github.com/busykya"
+  },
+  "plugins": [
+    {
+      "name": "ads-audit-optimizer",
+      "source": "./",
+      "description": "8 Claude skills to audit Google Ads, Meta Ads, SEO, tracking and offline marketing. Finds wasted spend, checks GA4 and consent setup, and writes a scored action plan.",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,5 +1,8 @@
-# ads-audit-optimizer
-AI-powered Google Ads and Meta (Facebook &amp; Instagram) Ads auditing, performance analysis, optimization recommendations and actionable growth strategies.
+# Ads Audit Optimizer: 8 Claude Skills for Google Ads, Meta Ads and Marketing Audits
+
+**[Website](https://busykya.github.io/ads-audit-optimizer/)** · [Install](#install) · [FAQ](#faq)
+
+AI-powered Google Ads and Meta (Facebook and Instagram) Ads auditing, performance analysis, optimization recommendations and actionable growth strategies.
 
 ## About
 
@@ -40,6 +43,13 @@ If a connector is missing, the skills fall back to file import (CSV/Excel export
 
 ## Install
 
+**Claude Code, as a plugin:**
+
+```text
+/plugin marketplace add busykya/ads-audit-optimizer
+/plugin install ads-audit-optimizer@busykya-ads
+```
+
 **Claude Code:** copy the folders in `skills/` to `~/.claude/skills/` (personal) or `.claude/skills/` in a project.
 
 **Claude.ai / Claude desktop:** zip each skill folder and upload it under Settings > Capabilities > Skills.
@@ -49,3 +59,22 @@ If a connector is missing, the skills fall back to file import (CSV/Excel export
 - Personal data (emails, phone numbers, names, addresses) in imported files is masked before analysis and never sent to outside services.
 - Benchmarks are researched with generic queries (industry, region, channel), never with the user's own figures or names.
 - API keys go in environment variables or the connector's own sign-in, never pasted into chat.
+
+## FAQ
+
+**Can Claude audit my Google Ads account?**
+Yes. Connect a read-only Google Ads connector or export your campaign data as CSV, and the skills review it.
+
+**Will it change my campaigns?**
+Not without your approval. The skills use read tools by default and ask before each specific change.
+
+**Does it cover Facebook and Instagram ads?**
+Yes. The paid ads audit covers Meta Ads, including creative fatigue and attribution.
+
+**Do I need every connector?**
+No. Any missing platform can be covered with a CSV or Excel export.
+
+## Related projects
+
+- [Lead Generation Audit skill for Meta and Google Ads](https://github.com/busykya/lead-gen-research-audit-skill)
+- [Video Summarizer skill for Claude](https://github.com/busykya/video-summarizer-skill)
